@@ -48,6 +48,11 @@
   #speakers .speaker-name {margin-top:11px;font-size:clamp(18px,4.8vw,23px);line-height:1.15;}
   #speakers .section-intro p {justify-self:start;text-align:left;margin-left:0;}
 }
+
+/* Linked profiles — retain the approved homepage composition. */
+#speakers .speaker-profile-link {display:block;color:inherit;}
+#speakers .speaker-profile-link:hover .speaker-name,
+#speakers .speaker-profile-link:focus-visible .speaker-name {color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;}
 </style>
 </head>
 <body>
@@ -92,20 +97,28 @@
 <section class="speakers-section" id="speakers"><div class="wrap"><div class="section-intro"><div><h2>Speakers<em> line-up.</em></h2></div><p>Full abstracts and programme details will be published later.</p></div>
 <div class="speaker-lineup" aria-label="Conference speakers">
   <article class="speaker-profile" id="speaker-zhuozhang-li">
+    <a class="speaker-profile-link" href="speakers/zhuozhang-li/">
     <img class="speaker-portrait" src="assets/speakers/zhuozhang-li.webp" alt="Portrait of Dr Zhuozhang Li" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 50%;"/>
     <h3 class="speaker-name">Dr Zhuozhang Li</h3>
+  </a>
   </article>
   <article class="speaker-profile" id="speaker-grace-gao">
+    <a class="speaker-profile-link" href="speakers/grace-gao/">
     <img class="speaker-portrait" src="assets/speakers/grace-gao.webp" alt="Portrait of Dr Grace Gao" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 20%;"/>
     <h3 class="speaker-name">Dr Grace Gao</h3>
+  </a>
   </article>
   <article class="speaker-profile" id="speaker-nadia-bertolino">
+    <a class="speaker-profile-link" href="speakers/nadia-bertolino/">
     <img class="speaker-portrait" src="assets/speakers/nadia-bertolino.webp" alt="Portrait of Dr Nadia Bertolino" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 50%;"/>
     <h3 class="speaker-name">Dr Nadia Bertolino</h3>
+  </a>
   </article>
   <article class="speaker-profile" id="speaker-jane-scoular">
+    <a class="speaker-profile-link" href="speakers/jane-scoular/">
     <img class="speaker-portrait" src="assets/speakers/jane-scoular.webp" alt="Portrait of Professor Jane Scoular" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 35%;"/>
     <h3 class="speaker-name">Professor Jane Scoular</h3>
+  </a>
   </article>
 </div>
 </div></section>

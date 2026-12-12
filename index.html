@@ -17,6 +17,38 @@
 <title>Gender-inclusive Cities | 01–02 June 2027 · Glasgow</title>
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="assets/style.css" rel="stylesheet"/>
+<style id="gic-speaker-lineup-styles">
+/* GIC 2027 — speaker line-up (homepage only). */
+#speakers .speaker-lineup {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(18px,2.5vw,40px);
+  margin-top:44px;
+  align-items:start;
+}
+#speakers .speaker-profile { min-width:0; margin:0; }
+#speakers .speaker-portrait {
+  display:block; width:100%; aspect-ratio:1/1; height:auto;
+  object-fit:cover; object-position:var(--portrait-position,50% 50%);
+  filter:grayscale(100%); background:#e4e3df;
+}
+#speakers .speaker-name {
+  margin:18px 0 0; color:var(--ink,#151515);
+  font-family:Helvetica,Arial,sans-serif;
+  font-size:clamp(21px,2.3vw,34px); font-weight:400;
+  line-height:1.12; letter-spacing:-.035em; text-transform:uppercase;
+  overflow-wrap:break-word;
+}
+@media(max-width:900px) {
+  #speakers .speaker-lineup {grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px;margin-top:32px;}
+  #speakers .speaker-name {font-size:clamp(23px,3.5vw,32px);}
+}
+@media(max-width:670px) {
+  #speakers .speaker-lineup {gap:26px 14px;margin-top:26px;}
+  #speakers .speaker-name {margin-top:11px;font-size:clamp(18px,4.8vw,23px);line-height:1.15;}
+  #speakers .section-intro p {justify-self:start;text-align:left;margin-left:0;}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -58,28 +90,24 @@
 </section>
 <main id="main">
 <section class="speakers-section" id="speakers"><div class="wrap"><div class="section-intro"><div><h2>Speakers<em> line-up.</em></h2></div><p>Full abstracts and programme details will be published later.</p></div>
-<section aria-labelledby="methods-title" class="speaker-group" data-deferred-speaker-content="" hidden="" id="methods">
-<div class="group-head"><div class="group-no">01<span class="group-sash">↗</span></div>
-<div><h3 id="methods-title">Methodologies for Gender-Inclusive Research</h3></div>
-<div class="chair"><span>SESSION CHAIR</span><strong>Prof. Maria do Mar Pereira</strong></div></div>
-<div class="speaker-grid"><article class="person-card" id="methods-1"><h4>Dr Victoria Clarke</h4><p class="person-role">Associate Professor in Qualitative and Critical Psychology</p><p class="person-institution">UWE Bristol</p></article><article class="person-card" id="methods-2"><h4>Dr Ellie Cosgrave</h4><p class="person-role">Director, Campaign for Inclusive Cities; Associate Professor</p><p class="person-institution">Publica / UCL Urban Lab</p></article><article class="person-card" id="methods-3"><h4>Jude Barber</h4><p class="person-role">Architect and Director</p><p class="person-institution">Collective Architecture</p></article><article class="person-card" id="methods-4"><h4>Prof. Lídia Puigvert</h4><p class="person-role">Professor of Sociology</p><p class="person-institution">University of Barcelona</p></article></div>
-</section><section aria-labelledby="experience-title" class="speaker-group" data-deferred-speaker-content="" hidden="" id="experience">
-<div class="group-head"><div class="group-no">02<span class="group-sash">↗</span></div>
-<div><h3 id="experience-title">Intersectionality and Lived Experience</h3></div>
-<div class="chair"><span>SESSION CHAIR</span><strong>Prof. Rowland Atkinson</strong></div></div>
-<div class="speaker-grid"><article class="person-card" id="experience-1"><h4>Prof. Suzanne Hall</h4><p class="person-role">Professor of Sociology; Urban Ethnographer</p><p class="person-institution">London School of Economics (LSE)</p></article><article class="person-card" id="experience-2"><h4>Dr Sophie Legros</h4><p class="person-role">ESRC Postdoctoral Fellow, International Development</p><p class="person-institution">London School of Economics (LSE)</p></article><article class="person-card" id="experience-3"><h4>Dr Bethan Harries</h4><p class="person-role">Senior Lecturer, Geography, Politics and Sociology</p><p class="person-institution">Newcastle University</p></article><article class="person-card" id="experience-4"><h4>Dr Jiayi Jin</h4><p class="person-role">Senior Lecturer</p><p class="person-institution">University of Strathclyde</p></article></div>
-</section><section aria-labelledby="policy-title" class="speaker-group" data-deferred-speaker-content="" hidden="" id="policy">
-<div class="group-head"><div class="group-no">03<span class="group-sash">↗</span></div>
-<div><h3 id="policy-title">Policy, Planning, and Practice</h3></div>
-<div class="chair"><span>SESSION CHAIR</span><strong>Eva Kail — Urban Planner and Gender Expert</strong></div></div>
-<div class="speaker-grid"><article class="person-card" id="policy-1"><h4>Dr Karen Horwood</h4><p class="person-role">Senior Lecturer in Planning</p><p class="person-institution muted-institution">Institution to be announced</p></article><article class="person-card" id="policy-2"><h4>Sara Ortiz Escalante</h4><p class="person-role">Urban Planner, Activist and Director</p><p class="person-institution">Col·lectiu Punt 6</p></article><article class="person-card" id="policy-3"><h4>Jenna Dutton</h4><p class="person-role">Urban Planner and Policy Advisor</p><p class="person-institution">Royal Town Planning Institute (RTPI)</p></article><article class="person-card" id="policy-4"><h4>Neba Sere</h4><p class="person-role">Architect, Spatial Practitioner and Co-Director</p><p class="person-institution">Black Females in Architecture</p></article></div>
-</section><section aria-labelledby="digital-title" class="speaker-group" data-deferred-speaker-content="" hidden="" id="digital">
-<div class="group-head"><div class="group-no">04<span class="group-sash">↗</span></div>
-<div><h3 id="digital-title">Digital Urban Futures and Technology</h3></div>
-<div class="chair"><span>SESSION CHAIR</span><strong>Prof. Katharine Willis</strong></div></div>
-<div class="speaker-grid"><article class="person-card" id="digital-1"><h4>Dr Angelika Strohmayer</h4><p class="person-role">Associate Professor, Design Arts and Creative Industries</p><p class="person-institution">Northumbria University</p></article><article class="person-card" id="digital-2"><h4>Dr Lara (Larissa) Suzuki</h4><p class="person-role">Technical Director, Office of the CTO</p><p class="person-institution">Google</p><span class="person-status">Not yet confirmed</span></article><article class="person-card" id="digital-3"><h4>Dr Charlotte Gould</h4><p class="person-role">Associate Dean, School of Art and Media</p><p class="person-institution">University of Brighton</p></article><article class="person-card" id="digital-4"><h4>Margarita Osipova</h4><p class="person-role">PhD Researcher</p><p class="person-institution">Bauhaus University Weimar</p></article></div>
-</section>
-<p class="speaker-disclaimer" data-deferred-speaker-content="" hidden="">Speaker list based on the current conference proposal. Final participation, dates and venue will be confirmed before public launch.</p>
+<div class="speaker-lineup" aria-label="Conference speakers">
+  <article class="speaker-profile" id="speaker-zhuozhang-li">
+    <img class="speaker-portrait" src="assets/speakers/zhuozhang-li.webp" alt="Portrait of Dr Zhuozhang Li" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 50%;"/>
+    <h3 class="speaker-name">Dr Zhuozhang Li</h3>
+  </article>
+  <article class="speaker-profile" id="speaker-grace-gao">
+    <img class="speaker-portrait" src="assets/speakers/grace-gao.webp" alt="Portrait of Dr Grace Gao" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 20%;"/>
+    <h3 class="speaker-name">Dr Grace Gao</h3>
+  </article>
+  <article class="speaker-profile" id="speaker-nadia-bertolino">
+    <img class="speaker-portrait" src="assets/speakers/nadia-bertolino.webp" alt="Portrait of Dr Nadia Bertolino" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 50%;"/>
+    <h3 class="speaker-name">Dr Nadia Bertolino</h3>
+  </article>
+  <article class="speaker-profile" id="speaker-jane-scoular">
+    <img class="speaker-portrait" src="assets/speakers/jane-scoular.webp" alt="Portrait of Professor Jane Scoular" width="600" height="600" loading="lazy" decoding="async" style="--portrait-position:50% 35%;"/>
+    <h3 class="speaker-name">Professor Jane Scoular</h3>
+  </article>
+</div>
 </div></section>
 <section class="themes-section wrap" id="themes"><div class="section-kicker">THE CONVERSATION</div><div class="themes-header"><h2>Four ways of<br/><em>seeing the city.</em></h2><p>From feminist research methods and everyday urban experience to planning decisions and digital futures.</p></div><div class="theme-list"><details class="theme-accordion" id="theme-methods"><summary class="theme-summary"><span class="theme-number">01</span><h3>Methodologies for Gender-Inclusive Research</h3><svg aria-hidden="true" class="theme-chevron" focusable="false" height="24" viewbox="0 0 24 24" width="24"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></summary><div class="theme-panel"><div class="theme-panel-content"><p>This session examines how participatory and feminist methodologies can challenge dominant masculinist approaches to urban planning and foreground situated knowledge. It explores methods such as gendered walks, participatory mapping, feminist GIS and other mixed-method approaches to analyse and understand the experiences of women and marginalised communities in urban spaces.</p></div></div></details><details class="theme-accordion" id="theme-experience"><summary class="theme-summary"><span class="theme-number">02</span><h3>Intersectionality and Lived Experience</h3><svg aria-hidden="true" class="theme-chevron" focusable="false" height="24" viewbox="0 0 24 24" width="24"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></summary><div class="theme-panel"><div class="theme-panel-content"><p>Drawing on intersectional feminist perspectives, the session examines how overlapping forms of inequality shape experiences of urban spaces, infrastructures, mobilities, safety and environmental risk. It explores how gender intersects with other social identities and structures of power to produce differentiated experiences of inclusion, exclusion and access to urban resources. By highlighting the diverse experiences, needs and forms of agency of women and marginalised communities, the session challenges universal assumptions about urban life.</p></div></div></details><details class="theme-accordion" id="theme-policy"><summary class="theme-summary"><span class="theme-number">03</span><h3>Policy, Planning, and Practice</h3><svg aria-hidden="true" class="theme-chevron" focusable="false" height="24" viewbox="0 0 24 24" width="24"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></summary><div class="theme-panel"><div class="theme-panel-content"><p>This session focuses on translating gender-inclusive and intersectional research into urban policy, planning, and practice. It examines the challenges, opportunities, and tensions involved in embedding feminist approaches within formal planning institutions, governance frameworks, and urban design processes. Drawing on gender mainstreaming frameworks, governance models, and tactical urbanism, the session highlights how urban research can meaningfully inform policymaking, community-led interventions, and co-creative planning processes.</p></div></div></details><details class="theme-accordion" id="theme-digital"><summary class="theme-summary"><span class="theme-number">04</span><h3>Digital Urban Futures and Technology</h3><svg aria-hidden="true" class="theme-chevron" focusable="false" height="24" viewbox="0 0 24 24" width="24"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></summary><div class="theme-panel"><div class="theme-panel-content"><p>The final session explores how emerging technologies, including artificial intelligence, big urban data and smart governance, are shaping the future of gender-inclusive cities. It considers the opportunities these technologies offer for more equitable decision-making, urban management and citizen engagement, while critically examining challenges relating to ethics, privacy, accessibility and digital exclusion.</p></div></div></details></div></section>
 <section class="programme-section" id="programme"><div class="wrap programme-inner"><div class="programme-lead"><div class="section-kicker">PROGRAMME</div><h2>Two days.<br/><em>Many perspectives.</em></h2>

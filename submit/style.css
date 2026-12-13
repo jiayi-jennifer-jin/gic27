@@ -113,3 +113,30 @@
 .form-section + .form-section { padding-top:0; margin-top:39px; }
 .paper-choice { padding-top:0; }
 @media(max-width:670px){ .form-section + .form-section { margin-top:30px; padding-top:0; } }
+
+
+/* GIC 2027 — compact homepage-style theme disclosures in the submission sidebar. */
+.submission-themes .theme-accordion {border-bottom:1px solid var(--line);background:transparent;}
+.submission-themes .theme-summary {
+  display:grid;grid-template-columns:45px minmax(0,1fr) 26px;gap:17px;
+  align-items:start;padding:20px 0 19px;cursor:pointer;
+  list-style:none;background:transparent;
+}
+.submission-themes .theme-summary::-webkit-details-marker {display:none;}
+.submission-themes .theme-summary::marker {content:'';}
+.submission-themes .theme-number {font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-.045em;}
+.submission-themes .theme-summary h3 {font-size:17px;line-height:1.36;font-weight:720;letter-spacing:-.025em;margin:0;}
+.submission-themes .theme-chevron {width:26px;height:26px;color:var(--blue);justify-self:end;transition:transform .2s ease;}
+.submission-themes .theme-chevron path {stroke-width:3.7;}
+.submission-themes .theme-accordion[open] .theme-chevron {transform:rotate(180deg);}
+.submission-themes .theme-panel {padding:0 0 22px 62px;background:transparent;border:0;box-shadow:none;}
+.submission-themes .theme-panel-content {background:transparent;border:0;box-shadow:none;}
+.submission-themes .theme-panel p {font-size:15px;line-height:1.65;color:#35363b;margin:0;overflow-wrap:anywhere;}
+@media(max-width:670px){
+ .submission-themes .theme-summary {grid-template-columns:40px minmax(0,1fr) 24px;gap:12px;padding:16px 0;}
+ .submission-themes .theme-number {font-size:21px;}
+ .submission-themes .theme-summary h3 {font-size:16px;}
+ .submission-themes .theme-chevron {width:24px;height:24px;}
+ .submission-themes .theme-panel {padding:0 0 20px 52px;}
+}
+@media(prefers-reduced-motion:reduce){.submission-themes .theme-chevron {transition:none;}}
